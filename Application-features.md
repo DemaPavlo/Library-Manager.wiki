@@ -2,3 +2,5 @@
 - Print list of overdue rent with their fines
 - Show book status at give time period
 - Renting book with specific time period
+- Add book
+- Add new client
