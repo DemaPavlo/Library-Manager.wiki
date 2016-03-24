@@ -15,3 +15,14 @@ Action: Add new field in editing form that represent needed data and automatical
 Result: User can now see all information about object he decided to edit
 
 ***
+
+3. Lost data in booking process
+
+Situation: When user confirms booking form two main process a executed. First program finds book that is being booked and changes status to 'not present' and after that creates booking record. But while this was happening error happend and book was shown as 'not present' in library but booking record was NOT created.
+Task: Come up with something to prevent data loss
+Action: Created transaction to rollback lost data if something will interrupted creating process
+Result: Not data lost appeared after that
+
+***
+
+4. 
