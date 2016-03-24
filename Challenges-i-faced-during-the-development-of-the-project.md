@@ -33,3 +33,10 @@ Action: Created transaction to rollback lost data if something will interrupted 
 Result: Not data lost appeared after that
 
 ***
+
+Null, bad reference, no data...
+
+Situation: Hell a lot of problems with null or blank strings or other no fill data
+Task: Handle all of possible empty data
+Action: A lot of if's, tryParse and other thing to help
+Result: Nice data validation
