@@ -1,3 +1,10 @@
+Situation: After i came up with idea of my project i had like six day to create it. BUT with my luck, light went of for two day so and third day i was busy. So i had 3 day to implement my idea.
+Task: Survive
+Action: I did nonstop programming marathon for 3 day without rest and even didn't go to university
+Result: Project was completed... almost... But is working
+
+***
+
 Image conversion from Image type to byte array and other way (Hardest One)
 
 Situation: When user clicks edit button and the image of book/member is already present (image is automatically read from database as byte array and converted into Image type that is shown in picture box) then after clicking confirm button strange error appears about image(type Image) conversion back into byte array   
@@ -24,4 +31,3 @@ Action: Created transaction to rollback lost data if something will interrupted 
 Result: Not data lost appeared after that
 
 ***
-
