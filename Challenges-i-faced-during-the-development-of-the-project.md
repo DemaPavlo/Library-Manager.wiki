@@ -1,4 +1,4 @@
-1. Image conversion from Image type to byte array and other way (Hardest One)
+Image conversion from Image type to byte array and other way (Hardest One)
 
 Situation: When user clicks edit button and the image of book/member is already present (image is automatically read from database as byte array and converted into Image type that is shown in picture box) then after clicking confirm button strange error appears about image(type Image) conversion back into byte array   
 Task: Found out where problem lies
@@ -7,7 +7,7 @@ Result: Moral exhaustion, but program successfully worked and now member can see
 
 ***
 
-2. Sending object information
+Sending object information
 
 Situation: When editing book/member/booking i wanted all existing information about this object to fill text boxes so our user wouldn't need to refill everything for no reason.
 Task: Data transfer between forms
@@ -16,7 +16,7 @@ Result: User can now see all information about object he decided to edit
 
 ***
 
-3. Lost data in booking process
+Lost data in booking process
 
 Situation: When user confirms booking form two main process a executed. First program finds book that is being booked and changes status to 'not present' and after that creates booking record. But while this was happening error happend and book was shown as 'not present' in library but booking record was NOT created.
 Task: Come up with something to prevent data loss
@@ -25,4 +25,3 @@ Result: Not data lost appeared after that
 
 ***
 
-4. 
