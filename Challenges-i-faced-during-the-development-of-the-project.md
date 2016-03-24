@@ -1,3 +1,5 @@
+Lucky me
+
 Situation: After i came up with idea of my project i had like six day to create it. BUT with my luck, light went of for two day so and third day i was busy. So i had 3 day to implement my idea.
 Task: Survive
 Action: I did nonstop programming marathon for 3 day without rest and even didn't go to university
